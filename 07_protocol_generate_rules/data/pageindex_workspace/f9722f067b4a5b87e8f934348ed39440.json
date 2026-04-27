@@ -1,0 +1,40 @@
+{
+  "id": "f9722f067b4a5b87e8f934348ed39440",
+  "type": "md",
+  "path": "/home/hks/sh/interface_projects/07_protocol_generate_rules/data/pageindex_docs/target_61a43e38a65d0fd7d0066addddd784c09aafd9de6a61303aca7315c7023ccdbd.md",
+  "doc_name": "target_61a43e38a65d0fd7d0066addddd784c09aafd9de6a61303aca7315c7023ccdbd",
+  "doc_description": "Temp_Report",
+  "line_count": 13,
+  "structure": [
+    {
+      "title": "Temp_Report",
+      "node_id": "0000",
+      "line_num": 1,
+      "physical_index": 1,
+      "text": "# Temp_Report\n\n- role: target\n- protocol_type: Temp_Report\n- message_code: TEMP.REPORT\n\n## Protocol Definition\n\n<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<NameSpace>\n  <Item name=\"temperature_c\" defaultValue=\"0\">10</Item>\n  <Item name=\"alarm\" defaultValue=\"0\">6</Item>",
+      "summary": "# Temp_Report - role: target - protocol_type: Temp_Report - message_code: TEMP.REPORT ## Protocol Definition <?xml version=\"1.0\" encoding=\"utf-8\"?> <NameSpace> <Item name=\"temperature_c\" defaultValue=\"0\">10</Item> <Item name=\"alarm\" defaultValue=\"0\">6</Item>",
+      "nodes": [
+        {
+          "title": "Temp_Report",
+          "node_id": "0001",
+          "line_num": 1,
+          "physical_index": 1,
+          "text": "# Temp_Report\n\n- role: target\n- protocol_type: Temp_Report\n- message_code: TEMP.REPORT",
+          "summary": "# Temp_Report - role: target - protocol_type: Temp_Report - message_code: TEMP.REPORT",
+          "nodes": [
+            {
+              "title": "Protocol Definition",
+              "node_id": "0002",
+              "line_num": 7,
+              "physical_index": 7,
+              "text": "## Protocol Definition\n\n<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<NameSpace>\n  <Item name=\"temperature_c\" defaultValue=\"0\">10</Item>\n  <Item name=\"alarm\" defaultValue=\"0\">6</Item>\n</NameSpace>",
+              "summary": "## Protocol Definition <?xml version=\"1.0\" encoding=\"utf-8\"?> <NameSpace> <Item name=\"temperature_c\" defaultValue=\"0\">10</Item> <Item name=\"alarm\" defaultValue=\"0\">6</Item> </NameSpace>",
+              "nodes": []
+            }
+          ]
+        }
+      ],
+      "prefix_summary": "# Temp_Report\n\n- role: target\n- protocol_type: Temp_Report\n- message_code: TEMP.REPORT\n\n## Protocol Definition\n\n<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<NameSpace>\n  <Item name=\"temperature_c\" defaultValue=\"0\">10</Item>\n  <Item name=\"alarm\" defaultValue=\"0\">6</Item>"
+    }
+  ]
+}

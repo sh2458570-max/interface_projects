@@ -1,0 +1,34 @@
+{
+  "dataset_id": "ds_1776946244_9c02fc37",
+  "total_qa": 1,
+  "created_at": "2026-04-23T21:35:09.331431",
+  "qa_pairs": [
+    {
+      "qa_id": "qa_1776951309_0_8d2f7e",
+      "source_block_ids": [
+        "1",
+        "2",
+        "3"
+      ],
+      "question": "What is the MAD value for the mission assignment 'Destruction Orders'?",
+      "answer": "null",
+      "qa_task_type": "protocol_understanding",
+      "conversion_mode": null,
+      "conversion_formula": null,
+      "source_field": null,
+      "source_fields": [],
+      "target_field": null,
+      "concept_name": null,
+      "formula_kind": null,
+      "target_protocol_type": null,
+      "target_message_code": null,
+      "instruction": "",
+      "is_low_quality": true,
+      "quality_reason": "答案过短; 答案缺乏具体数值",
+      "extracted_info": null,
+      "validation_result": null,
+      "protocol_type": "Link16",
+      "created_at": "2026-04-23T21:35:09.328870"
+    }
+  ]
+}

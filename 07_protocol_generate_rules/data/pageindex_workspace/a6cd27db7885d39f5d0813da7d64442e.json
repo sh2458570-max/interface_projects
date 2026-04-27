@@ -1,0 +1,40 @@
+{
+  "id": "a6cd27db7885d39f5d0813da7d64442e",
+  "type": "md",
+  "path": "/home/hks/sh/interface_projects/07_protocol_generate_rules/data/pageindex_docs/target_689a36c287d7c3d5ef4f77aedeb5e228b5bca3bcb7231e8fd1afe4ce942d02b2.md",
+  "doc_name": "target_689a36c287d7c3d5ef4f77aedeb5e228b5bca3bcb7231e8fd1afe4ce942d02b2",
+  "doc_description": "K5_1",
+  "line_count": 43,
+  "structure": [
+    {
+      "title": "K5_1",
+      "node_id": "0000",
+      "line_num": 1,
+      "physical_index": 1,
+      "text": "# K5_1\n\n- role: target\n- protocol_type: K5_1\n- message_code: K5.1\n\n## Protocol Definition\n\n<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<NameSpace xmlns=\"k/k5_1\">\n    <Head_Origin:NameSpace xmlns:Head_Origin=\"k/k5_1/Origin\">\n        <Head_Origin:Item xmlns:Head_Origin=\"k/k5_1/Origin\" defaultValue=\"1\" name=\"GRI1\">1</Head_Origin:Item>",
+      "summary": "# K5_1 - role: target - protocol_type: K5_1 - message_code: K5.1 ## Protocol Definition <?xml version=\"1.0\" encoding=\"UTF-8\"?> <NameSpace xmlns=\"k/k5_1\"> <Head_Origin:NameSpace xmlns:Head_Origin=\"k/k5_1/Origin\"> <Head_Origin:Item xmlns:Head_Origin=\"k/k5_1/Origin\" defaultValue=\"1\" name=\"GRI1\">1</Head_Origin:Item>",
+      "nodes": [
+        {
+          "title": "K5_1",
+          "node_id": "0001",
+          "line_num": 1,
+          "physical_index": 1,
+          "text": "# K5_1\n\n- role: target\n- protocol_type: K5_1\n- message_code: K5.1",
+          "summary": "# K5_1 - role: target - protocol_type: K5_1 - message_code: K5.1",
+          "nodes": [
+            {
+              "title": "Protocol Definition",
+              "node_id": "0002",
+              "line_num": 7,
+              "physical_index": 7,
+              "text": "## Protocol Definition\n\n<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<NameSpace xmlns=\"k/k5_1\">\n    <Head_Origin:NameSpace xmlns:Head_Origin=\"k/k5_1/Origin\">\n        <Head_Origin:Item xmlns:Head_Origin=\"k/k5_1/Origin\" defaultValue=\"1\" name=\"GRI1\">1</Head_Origin:Item>\n        <Head_Origin:Group xmlns:Head_Origin=\"k/k5_1/Origin\" max=\"5\" condition=\"!0\" corr=\"Head_Origin:Item.GRI1\" name=\"循环1\">\n            <Head_Origin:Item xmlns:Head_Origin=\"k/k5_1/Origin\" defaultValue=\"1\" name=\"空中目标或平台类型\">8</Head_Origin:Item>\n            <Head_Origin:Item xmlns:Head_Origin=\"k/k5_1/Origin\" defaultValue=\"1\" name=\"架数\">4</Head_Origin:Item>\n            <Head_Origin:Item xmlns:Head_Origin=\"k/k5_1/Origin\" defaultValue=\"1\" name=\"GRI2\">1</Head_Origin:Item>\n            <Head_Origin:Group xmlns:Head_Origin=\"k/k5_1/Origin\" max=\"16\" condition=\"!0\" corr=\"Head_Origin:Item.GRI2\" name=\"循环2\">\n                <Head_Origin:Item xmlns:Head_Origin=\"k/k5_1/Origin\" defaultValue=\"1\" name=\"经度_精度0.0013分\">24</Head_Origin:Item>\n                <Head_Origin:Item xmlns:Head_Origin=\"k/k5_1/Origin\" defaultValue=\"1\" name=\"纬度_精度0.0013分\">23</Head_Origin:Item>\n                <Head_Origin:Item xmlns:Head_Origin=\"k/k5_1/Origin\" defaultValue=\"1\" name=\"FPI11\">1</Head_Origin:Item>\n                <Head_Origin:Field xmlns:Head_Origin=\"k/k5_1/Origin\" corr=\"Head_Origin:Item.FPI11\" name=\"分支1\" value=\"1\">\n                    <Head_Origin:Item xmlns:Head_Origin=\"k/k5_1/Origin\" defaultValue=\"24566\" name=\"高程\">20</Head_Origin:Item>\n                </Head_Origin:Field>\n                <Head_Origin:Item xmlns:Head_Origin=\"k/k5_1/Origin\" defaultValue=\"0\" name=\"GPI1\">1</Head_Origin:Item>\n                <Head_Origin:Field xmlns:Head_Origin=\"k/k5_1/Origin\" corr=\"Head_Origin:Item.GPI1\" name=\"分支2\" value=\"1\">\n                    <Head_Origin:Item xmlns:Head_Origin=\"k/k5_1/Origin\" name=\"日\">5</Head_Origin:Item>\n                    <Head_Origin:Item xmlns:Head_Origin=\"k/k5_1/Origin\" name=\"小时\">5</Head_Origin:Item>\n                    <Head_Origin:Item xmlns:Head_Origin=\"k/k5_1/Origin\" name=\"分钟\">6</Head_Origin:Item>\n                    <Head_Origin:Item xmlns:Head_Origin=\"k/k5_1/Origin\" name=\"秒\">6</Head_Origin:Item>\n                </Head_Origin:Field>\n            </Head_Origin:Group>\n            <Head_Origin:Item xmlns:Head_Origin=\"k/k5_1/Origin\" defaultValue=\"1\" name=\"FPI22\">1</Head_Origin:Item>\n            <Head_Origin:Field xmlns:Head_Origin=\"k/k5_1/Origin\" corr=\"Head_Origin:Item.FPI22\" name=\"分支3\" value=\"1\">\n                <Head_Origin:Item xmlns:Head_Origin=\"k/k5_1/Origin\" name=\"空中目标或平台任务\">8</Head_Origin:Item>\n            </Head_Origin:Field>\n        </Head_Origin:Group>\n    </Head_Origin:NameSpace>\n    <MessCode xmlns=\"k/k5_1\">\n        <PreSeq xmlns=\"k/k5_1\" cycle=\"0\" name=\"Seq_1\" times=\"1\">\n            <Member xmlns=\"k/k5_1\" corr=\"Head_Origin:StructMess.消息功能域\">5</Member>\n        </PreSeq>\n    </MessCode>\n</NameSpace>",
+              "summary": "## Protocol Definition <?xml version=\"1.0\" encoding=\"UTF-8\"?> <NameSpace xmlns=\"k/k5_1\"> <Head_Origin:NameSpace xmlns:Head_Origin=\"k/k5_1/Origin\"> <Head_Origin:Item xmlns:Head_Origin=\"k/k5_1/Origin\" defaultValue=\"1\" name=\"GRI1\">1</Head_Origin:Item> <Head_Origin:Group xmlns:Head_Origin=\"k/k5_1/Origin\" max=\"5\" condition=\"!0\" corr=\"Head_Origin:Item.GRI1\" name=\"循环1\"> <Head_Origin:Item xmlns:Head_Origin=\"k/k5_1/Origin\" defaultValue=\"1\" name=\"空中目标或平台类型\">8</Head_Origin:Item> <Head_Origin:Item xmlns:Head_Origin=\"k/k5_1/Origin\" defaultValue=\"1\" name=\"架数\">4</Head_Origin:Item> <Head_Origin:Item xmlns:...",
+              "nodes": []
+            }
+          ]
+        }
+      ],
+      "prefix_summary": "# K5_1\n\n- role: target\n- protocol_type: K5_1\n- message_code: K5.1\n\n## Protocol Definition\n\n<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<NameSpace xmlns=\"k/k5_1\">\n    <Head_Origin:NameSpace xmlns:Head_Origin=\"k/k5_1/Origin\">\n        <Head_Origin:Item xmlns:Head_Origin=\"k/k5_1/Origin\" defaultValue=\"1\" name=\"GRI1\">1</Head_Origin:Item>"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "78b15ab9fe49e5709a470dc36521d07700681ff113555cb22cf02a60f6ee2237": {
+    "doc_id": "c7c272808d44447cd4383dc823cc56d2",
+    "role": "target",
+    "file_path": "/home/hks/sh/interface_projects/04_semantic_chunk/data/pageindex_docs/ifp_proj_000852/docset_1776355773_280cae/target_78b15ab9fe49e5709a470dc36521d07700681ff113555cb22cf02a60f6ee2237.md",
+    "protocol_type": "J12.0",
+    "message_code": "J12.0",
+    "name": null
+  },
+  "cc15ad59aaa332905f5de82fd0a0ed86805482446638f797ffa08328feb8bdd0": {
+    "doc_id": "442b4a54fd2071c04c23a3b53626b755",
+    "role": "target",
+    "file_path": "/home/hks/sh/interface_projects/04_semantic_chunk/data/pageindex_docs/ifp_proj_000852/docset_1776355773_280cae/target_cc15ad59aaa332905f5de82fd0a0ed86805482446638f797ffa08328feb8bdd0.md",
+    "protocol_type": "J12.0",
+    "message_code": null,
+    "name": null
+  }
+}

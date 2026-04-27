@@ -1,0 +1,40 @@
+{
+  "id": "c7c272808d44447cd4383dc823cc56d2",
+  "type": "md",
+  "path": "/home/hks/sh/interface_projects/04_semantic_chunk/data/pageindex_docs/ifp_proj_000852/docset_1776355773_280cae/target_78b15ab9fe49e5709a470dc36521d07700681ff113555cb22cf02a60f6ee2237.md",
+  "doc_name": "target_78b15ab9fe49e5709a470dc36521d07700681ff113555cb22cf02a60f6ee2237",
+  "doc_description": "J12.0",
+  "line_count": 9,
+  "structure": [
+    {
+      "title": "J12.0",
+      "node_id": "0000",
+      "line_num": 1,
+      "physical_index": 1,
+      "text": "# J12.0\n\n- role: target\n- protocol_type: J12.0\n- message_code: J12.0\n\n## Protocol Definition",
+      "summary": "# J12.0 - role: target - protocol_type: J12.0 - message_code: J12.0 ## Protocol Definition",
+      "nodes": [
+        {
+          "title": "J12.0",
+          "node_id": "0001",
+          "line_num": 1,
+          "physical_index": 1,
+          "text": "# J12.0\n\n- role: target\n- protocol_type: J12.0\n- message_code: J12.0",
+          "summary": "# J12.0 - role: target - protocol_type: J12.0 - message_code: J12.0",
+          "nodes": [
+            {
+              "title": "Protocol Definition",
+              "node_id": "0002",
+              "line_num": 7,
+              "physical_index": 7,
+              "text": "## Protocol Definition",
+              "summary": "## Protocol Definition",
+              "nodes": []
+            }
+          ]
+        }
+      ],
+      "prefix_summary": "# J12.0\n\n- role: target\n- protocol_type: J12.0\n- message_code: J12.0\n\n## Protocol Definition"
+    }
+  ]
+}

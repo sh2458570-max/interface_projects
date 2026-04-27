@@ -1,0 +1,21 @@
+{
+  "host": "127.0.0.1",
+  "interfaces": [
+    "08",
+    "10"
+  ],
+  "suites": [
+    "codegen",
+    "rule-eval"
+  ],
+  "passed": false,
+  "results": [
+    {
+      "name": "request-error",
+      "passed": false,
+      "details": {
+        "error": "HTTPConnectionPool(host='127.0.0.1', port=6108): Max retries exceeded with url: /api/code_generation/generate (Caused by NewConnectionError(\"HTTPConnection(host='127.0.0.1', port=6108): Failed to establish a new connection: [Errno 111] Connection refused\"))"
+      }
+    }
+  ]
+}

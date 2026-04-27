@@ -1,0 +1,527 @@
+{
+  "dataset_id": "ds_1776939133_3a18f2d4",
+  "total_chunks": 5,
+  "created_at": "2026-04-23T18:12:27.553128",
+  "chunks": [
+    {
+      "chunk_id": "chk_1776939144_0_cc6161b6",
+      "project_id": "proj_path_e2e",
+      "dataset_id": "ds_1776939133_3a18f2d4",
+      "source_block_ids": [
+        1,
+        2,
+        3
+      ],
+      "semantic_type": "general_content",
+      "content_snapshot": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<NameSpace xmlns=\"k/k1_6\">\n<Head_Origin:NameSpace xmlns:Head_Origin=\"k/k1_6/Origin\">\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"威胁类型\">4</Head_Origin:Item>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"威胁形式\">4</Head_Origin:Item>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"FPI11\">1</Head_Origin:Item>\n\n<Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.FPI11\" name=\"分支1\" value=\"1\">...",
+      "metadata": {
+        "protocol_anchor": "",
+        "field_names": [
+          "CORR",
+          "DEFAULTVALUE",
+          "ENCODING",
+          "FPI11",
+          "FPI2",
+          "FPI3",
+          "HEAD_ORIGIN",
+          "ITEM",
+          "ITEM.FPI11",
+          "ITEM.FPI2",
+          "ITEM.FPI3",
+          "K/K1_6",
+          "K/K1_6/ORIGIN",
+          "NAME",
+          "NAMESPACE",
+          "UTF-8",
+          "VERSION",
+          "XMLNS"
+        ],
+        "field_count": 18,
+        "formula_count": 0,
+        "mapping_pair_count": 0,
+        "bit_coverage_count": 0,
+        "range_coverage_count": 0,
+        "token_estimate": 410,
+        "quality_score": 59.2,
+        "evidence_score": 70.2,
+        "noise_penalty": 6.0,
+        "noisy_block_count": 0,
+        "block_count": 3,
+        "merge_method": "token_split",
+        "reason": "token限制拆分",
+        "created_method": "semantic_chunk_api"
+      },
+      "created_at": "2026-04-23T18:12:24.894028",
+      "source_blocks": [
+        {
+          "block_id": 1,
+          "project_id": "proj_path_e2e",
+          "file_name": "k1.6.xml",
+          "page_num": 1,
+          "content": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<NameSpace xmlns=\"k/k1_6\">\n    <Head_Origin:NameSpace xmlns:Head_Origin=\"k/k1_6/Origin\">\n        <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"威胁类型\">4</Head_Origin:Item>\n        <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"威胁形式\">4</Head_Origin:Item>\n        <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"FPI11\">1</Head_Origin:Item>",
+          "block_type": "text",
+          "cleaned_content": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<NameSpace xmlns=\"k/k1_6\">\n<Head_Origin:NameSpace xmlns:Head_Origin=\"k/k1_6/Origin\">\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"威胁类型\">4</Head_Origin:Item>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"威胁形式\">4</Head_Origin:Item>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"FPI11\">1</Head_Origin:Item>",
+          "metadata": {
+            "source": "/home/hks/sh/code_generation/K/k1.6.xml",
+            "file_name": "k1.6.xml",
+            "file_type": "xml",
+            "chunk_id": 0,
+            "total_chunks": 14
+          },
+          "created_at": "2026-04-23T18:12:13.591461",
+          "updated_at": "2026-04-23T18:12:13.591466",
+          "type": "text"
+        },
+        {
+          "block_id": 2,
+          "project_id": "proj_path_e2e",
+          "file_name": "k1.6.xml",
+          "page_num": 2,
+          "content": "<Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.FPI11\" name=\"分支1\" value=\"1\">\n            <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"作战单元编号\">32</Head_Origin:Item>\n        </Head_Origin:Field>\n        <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"FPI2\">1</Head_Origin:Item>\n        <Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.FPI2\" name=\"分支2\" value=\"1\">",
+          "block_type": "text",
+          "cleaned_content": "<Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.FPI11\" name=\"分支1\" value=\"1\">\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"作战单元编号\">32</Head_Origin:Item>\n</Head_Origin:Field>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"FPI2\">1</Head_Origin:Item>\n<Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.FPI2\" name=\"分支2\" value=\"1\">",
+          "metadata": {
+            "source": "/home/hks/sh/code_generation/K/k1.6.xml",
+            "file_name": "k1.6.xml",
+            "file_type": "xml",
+            "chunk_id": 1,
+            "total_chunks": 14
+          },
+          "created_at": "2026-04-23T18:12:13.591470",
+          "updated_at": "2026-04-23T18:12:13.591470",
+          "type": "text"
+        },
+        {
+          "block_id": 3,
+          "project_id": "proj_path_e2e",
+          "file_name": "k1.6.xml",
+          "page_num": 3,
+          "content": "<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"目标编号\">39</Head_Origin:Item>\n        </Head_Origin:Field>\n        <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"FPI3\">1</Head_Origin:Item>\n        <Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.FPI3\" name=\"分支3\" value=\"1\">\n            <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"目标数量\">14</Head_Origin:Item>\n        </Head_Origin:Field>",
+          "block_type": "text",
+          "cleaned_content": "<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"目标编号\">39</Head_Origin:Item>\n</Head_Origin:Field>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"FPI3\">1</Head_Origin:Item>\n<Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.FPI3\" name=\"分支3\" value=\"1\">\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"目标数量\">14</Head_Origin:Item>\n</Head_Origin:Field>",
+          "metadata": {
+            "source": "/home/hks/sh/code_generation/K/k1.6.xml",
+            "file_name": "k1.6.xml",
+            "file_type": "xml",
+            "chunk_id": 2,
+            "total_chunks": 14
+          },
+          "created_at": "2026-04-23T18:12:13.591473",
+          "updated_at": "2026-04-23T18:12:13.591474",
+          "type": "text"
+        }
+      ],
+      "merged_content": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<NameSpace xmlns=\"k/k1_6\">\n<Head_Origin:NameSpace xmlns:Head_Origin=\"k/k1_6/Origin\">\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"威胁类型\">4</Head_Origin:Item>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"威胁形式\">4</Head_Origin:Item>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"FPI11\">1</Head_Origin:Item>\n\n<Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.FPI11\" name=\"分支1\" value=\"1\">\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"作战单元编号\">32</Head_Origin:Item>\n</Head_Origin:Field>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"FPI2\">1</Head_Origin:Item>\n<Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.FPI2\" name=\"分支2\" value=\"1\">\n\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"目标编号\">39</Head_Origin:Item>\n</Head_Origin:Field>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"FPI3\">1</Head_Origin:Item>\n<Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.FPI3\" name=\"分支3\" value=\"1\">\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"目标数量\">14</Head_Origin:Item>\n</Head_Origin:Field>",
+      "source_block_count": 3
+    },
+    {
+      "chunk_id": "chk_1776939144_1_ac3db2a8",
+      "project_id": "proj_path_e2e",
+      "dataset_id": "ds_1776939133_3a18f2d4",
+      "source_block_ids": [
+        4,
+        5
+      ],
+      "semantic_type": "general_content",
+      "content_snapshot": "</Head_Origin:Field>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"GPI1\">1</Head_Origin:Item>\n<Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.GPI1\" name=\"分支4\" value=\"1\">\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"经度\">24</Head_Origin:Item>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"纬度\">23</Head_Origin:Item>\n\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"FPI4\">1</Head_Origin:Item>\n<Hea...",
+      "metadata": {
+        "protocol_anchor": "",
+        "field_names": [
+          "CORR",
+          "DEFAULTVALUE",
+          "FPI4",
+          "GPI1",
+          "HEAD_ORIGIN",
+          "ITEM",
+          "ITEM.FPI4",
+          "ITEM.GPI1",
+          "K/K1_6/ORIGIN",
+          "NAME",
+          "XMLNS"
+        ],
+        "field_count": 11,
+        "formula_count": 0,
+        "mapping_pair_count": 0,
+        "bit_coverage_count": 0,
+        "range_coverage_count": 0,
+        "token_estimate": 234,
+        "quality_score": 45.34,
+        "evidence_score": 44.4,
+        "noise_penalty": 4.0,
+        "noisy_block_count": 0,
+        "block_count": 2,
+        "merge_method": "token_split",
+        "reason": "token限制拆分",
+        "created_method": "semantic_chunk_api"
+      },
+      "created_at": "2026-04-23T18:12:24.894081",
+      "source_blocks": [
+        {
+          "block_id": 4,
+          "project_id": "proj_path_e2e",
+          "file_name": "k1.6.xml",
+          "page_num": 4,
+          "content": "</Head_Origin:Field>\n        <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"GPI1\">1</Head_Origin:Item>\n        <Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.GPI1\" name=\"分支4\" value=\"1\">\n            <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"经度\">24</Head_Origin:Item>\n            <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"纬度\">23</Head_Origin:Item>",
+          "block_type": "text",
+          "cleaned_content": "</Head_Origin:Field>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"GPI1\">1</Head_Origin:Item>\n<Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.GPI1\" name=\"分支4\" value=\"1\">\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"经度\">24</Head_Origin:Item>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"纬度\">23</Head_Origin:Item>",
+          "metadata": {
+            "source": "/home/hks/sh/code_generation/K/k1.6.xml",
+            "file_name": "k1.6.xml",
+            "file_type": "xml",
+            "chunk_id": 3,
+            "total_chunks": 14
+          },
+          "created_at": "2026-04-23T18:12:13.591476",
+          "updated_at": "2026-04-23T18:12:13.591476",
+          "type": "text"
+        },
+        {
+          "block_id": 5,
+          "project_id": "proj_path_e2e",
+          "file_name": "k1.6.xml",
+          "page_num": 5,
+          "content": "<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"FPI4\">1</Head_Origin:Item>\n            <Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.FPI4\" name=\"分支5\" value=\"1\">\n                <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"高程\">20</Head_Origin:Item>\n            </Head_Origin:Field>\n        </Head_Origin:Field>",
+          "block_type": "text",
+          "cleaned_content": "<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"FPI4\">1</Head_Origin:Item>\n<Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.FPI4\" name=\"分支5\" value=\"1\">\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"高程\">20</Head_Origin:Item>\n</Head_Origin:Field>",
+          "metadata": {
+            "source": "/home/hks/sh/code_generation/K/k1.6.xml",
+            "file_name": "k1.6.xml",
+            "file_type": "xml",
+            "chunk_id": 4,
+            "total_chunks": 14
+          },
+          "created_at": "2026-04-23T18:12:13.591478",
+          "updated_at": "2026-04-23T18:12:13.591479",
+          "type": "text"
+        }
+      ],
+      "merged_content": "</Head_Origin:Field>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"GPI1\">1</Head_Origin:Item>\n<Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.GPI1\" name=\"分支4\" value=\"1\">\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"经度\">24</Head_Origin:Item>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"纬度\">23</Head_Origin:Item>\n\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"FPI4\">1</Head_Origin:Item>\n<Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.FPI4\" name=\"分支5\" value=\"1\">\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"高程\">20</Head_Origin:Item>\n</Head_Origin:Field>",
+      "source_block_count": 2
+    },
+    {
+      "chunk_id": "chk_1776939144_2_608259e2",
+      "project_id": "proj_path_e2e",
+      "dataset_id": "ds_1776939133_3a18f2d4",
+      "source_block_ids": [
+        6,
+        7,
+        8
+      ],
+      "semantic_type": "general_content",
+      "content_snapshot": "</Head_Origin:Field>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"GPI2\">1</Head_Origin:Item>\n<Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.GPI2\" name=\"分支6\" value=\"1\">\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"运动速度\">13</Head_Origin:Item>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"运动方向\">13</Head_Origin:Item>\n</Head_Origin:Field>\n\n</Head_Origin:Field>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultV...",
+      "metadata": {
+        "protocol_anchor": "",
+        "field_names": [
+          "CORR",
+          "DEFAULTVALUE",
+          "GPI2",
+          "GPI3",
+          "GPI4",
+          "HEAD_ORIGIN",
+          "ITEM",
+          "ITEM.GPI2",
+          "ITEM.GPI3",
+          "ITEM.GPI4",
+          "K/K1_6/ORIGIN",
+          "NAME",
+          "XMLNS"
+        ],
+        "field_count": 13,
+        "formula_count": 0,
+        "mapping_pair_count": 0,
+        "bit_coverage_count": 0,
+        "range_coverage_count": 0,
+        "token_estimate": 399,
+        "quality_score": 57.51,
+        "evidence_score": 66.6,
+        "noise_penalty": 6.0,
+        "noisy_block_count": 0,
+        "block_count": 3,
+        "merge_method": "token_split",
+        "reason": "token限制拆分",
+        "created_method": "semantic_chunk_api"
+      },
+      "created_at": "2026-04-23T18:12:24.894120",
+      "source_blocks": [
+        {
+          "block_id": 6,
+          "project_id": "proj_path_e2e",
+          "file_name": "k1.6.xml",
+          "page_num": 6,
+          "content": "</Head_Origin:Field>\n        <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"GPI2\">1</Head_Origin:Item>\n        <Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.GPI2\" name=\"分支6\" value=\"1\">\n            <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"运动速度\">13</Head_Origin:Item>\n            <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"运动方向\">13</Head_Origin:Item>\n        </Head_Origin:Field>",
+          "block_type": "text",
+          "cleaned_content": "</Head_Origin:Field>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"GPI2\">1</Head_Origin:Item>\n<Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.GPI2\" name=\"分支6\" value=\"1\">\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"运动速度\">13</Head_Origin:Item>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"运动方向\">13</Head_Origin:Item>\n</Head_Origin:Field>",
+          "metadata": {
+            "source": "/home/hks/sh/code_generation/K/k1.6.xml",
+            "file_name": "k1.6.xml",
+            "file_type": "xml",
+            "chunk_id": 5,
+            "total_chunks": 14
+          },
+          "created_at": "2026-04-23T18:12:13.591481",
+          "updated_at": "2026-04-23T18:12:13.591481",
+          "type": "text"
+        },
+        {
+          "block_id": 7,
+          "project_id": "proj_path_e2e",
+          "file_name": "k1.6.xml",
+          "page_num": 7,
+          "content": "</Head_Origin:Field>\n        <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"GPI3\">1</Head_Origin:Item>\n        <Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.GPI3\" name=\"分支7\" value=\"1\">\n            <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"日\">5</Head_Origin:Item>\n            <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"小时\">5</Head_Origin:Item>",
+          "block_type": "text",
+          "cleaned_content": "</Head_Origin:Field>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"GPI3\">1</Head_Origin:Item>\n<Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.GPI3\" name=\"分支7\" value=\"1\">\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"日\">5</Head_Origin:Item>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"小时\">5</Head_Origin:Item>",
+          "metadata": {
+            "source": "/home/hks/sh/code_generation/K/k1.6.xml",
+            "file_name": "k1.6.xml",
+            "file_type": "xml",
+            "chunk_id": 6,
+            "total_chunks": 14
+          },
+          "created_at": "2026-04-23T18:12:13.591483",
+          "updated_at": "2026-04-23T18:12:13.591484",
+          "type": "text"
+        },
+        {
+          "block_id": 8,
+          "project_id": "proj_path_e2e",
+          "file_name": "k1.6.xml",
+          "page_num": 8,
+          "content": "<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"分钟\">6</Head_Origin:Item>\n            <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"秒\">6</Head_Origin:Item>\n        </Head_Origin:Field>\n        <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"GPI4\">1</Head_Origin:Item>\n        <Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.GPI4\" name=\"分支8\" value=\"1\">",
+          "block_type": "text",
+          "cleaned_content": "<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"分钟\">6</Head_Origin:Item>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"秒\">6</Head_Origin:Item>\n</Head_Origin:Field>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"GPI4\">1</Head_Origin:Item>\n<Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.GPI4\" name=\"分支8\" value=\"1\">",
+          "metadata": {
+            "source": "/home/hks/sh/code_generation/K/k1.6.xml",
+            "file_name": "k1.6.xml",
+            "file_type": "xml",
+            "chunk_id": 7,
+            "total_chunks": 14
+          },
+          "created_at": "2026-04-23T18:12:13.591486",
+          "updated_at": "2026-04-23T18:12:13.591487",
+          "type": "text"
+        }
+      ],
+      "merged_content": "</Head_Origin:Field>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"GPI2\">1</Head_Origin:Item>\n<Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.GPI2\" name=\"分支6\" value=\"1\">\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"运动速度\">13</Head_Origin:Item>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"运动方向\">13</Head_Origin:Item>\n</Head_Origin:Field>\n\n</Head_Origin:Field>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"GPI3\">1</Head_Origin:Item>\n<Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.GPI3\" name=\"分支7\" value=\"1\">\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"日\">5</Head_Origin:Item>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"小时\">5</Head_Origin:Item>\n\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"分钟\">6</Head_Origin:Item>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"秒\">6</Head_Origin:Item>\n</Head_Origin:Field>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"GPI4\">1</Head_Origin:Item>\n<Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.GPI4\" name=\"分支8\" value=\"1\">",
+      "source_block_count": 3
+    },
+    {
+      "chunk_id": "chk_1776939144_3_4308ac93",
+      "project_id": "proj_path_e2e",
+      "dataset_id": "ds_1776939133_3a18f2d4",
+      "source_block_ids": [
+        9,
+        10
+      ],
+      "semantic_type": "general_content",
+      "content_snapshot": "<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"经度1\">24</Head_Origin:Item>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"纬度1\">23</Head_Origin:Item>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"FPI5\">1</Head_Origin:Item>\n<Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.FPI5\" name=\"分支9\" value=\"1\">\n\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"高程1\">20</Head_Origin:Item>\n</Head_Origin:Field>\n<Head_Origin:Item x...",
+      "metadata": {
+        "protocol_anchor": "",
+        "field_names": [
+          "CORR",
+          "DEFAULTVALUE",
+          "FPI5",
+          "GPI5",
+          "HEAD_ORIGIN",
+          "ITEM",
+          "ITEM.FPI5",
+          "ITEM.GPI5",
+          "K/K1_6/ORIGIN",
+          "NAME",
+          "XMLNS"
+        ],
+        "field_count": 11,
+        "formula_count": 0,
+        "mapping_pair_count": 0,
+        "bit_coverage_count": 0,
+        "range_coverage_count": 0,
+        "token_estimate": 257,
+        "quality_score": 45.34,
+        "evidence_score": 44.4,
+        "noise_penalty": 4.0,
+        "noisy_block_count": 0,
+        "block_count": 2,
+        "merge_method": "token_split",
+        "reason": "token限制拆分",
+        "created_method": "semantic_chunk_api"
+      },
+      "created_at": "2026-04-23T18:12:24.894151",
+      "source_blocks": [
+        {
+          "block_id": 9,
+          "project_id": "proj_path_e2e",
+          "file_name": "k1.6.xml",
+          "page_num": 9,
+          "content": "<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"经度1\">24</Head_Origin:Item>\n            <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"纬度1\">23</Head_Origin:Item>\n            <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"FPI5\">1</Head_Origin:Item>\n            <Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.FPI5\" name=\"分支9\" value=\"1\">",
+          "block_type": "text",
+          "cleaned_content": "<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"经度1\">24</Head_Origin:Item>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"纬度1\">23</Head_Origin:Item>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"FPI5\">1</Head_Origin:Item>\n<Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.FPI5\" name=\"分支9\" value=\"1\">",
+          "metadata": {
+            "source": "/home/hks/sh/code_generation/K/k1.6.xml",
+            "file_name": "k1.6.xml",
+            "file_type": "xml",
+            "chunk_id": 8,
+            "total_chunks": 14
+          },
+          "created_at": "2026-04-23T18:12:13.591488",
+          "updated_at": "2026-04-23T18:12:13.591489",
+          "type": "text"
+        },
+        {
+          "block_id": 10,
+          "project_id": "proj_path_e2e",
+          "file_name": "k1.6.xml",
+          "page_num": 10,
+          "content": "<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"高程1\">20</Head_Origin:Item>\n            </Head_Origin:Field>\n            <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"0\" name=\"GPI5\">1</Head_Origin:Item>\n            <Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.GPI5\" name=\"分支10\" value=\"1\">\n                <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"方或圆开关\">2</Head_Origin:Item>",
+          "block_type": "text",
+          "cleaned_content": "<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"高程1\">20</Head_Origin:Item>\n</Head_Origin:Field>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"0\" name=\"GPI5\">1</Head_Origin:Item>\n<Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.GPI5\" name=\"分支10\" value=\"1\">\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"方或圆开关\">2</Head_Origin:Item>",
+          "metadata": {
+            "source": "/home/hks/sh/code_generation/K/k1.6.xml",
+            "file_name": "k1.6.xml",
+            "file_type": "xml",
+            "chunk_id": 9,
+            "total_chunks": 14
+          },
+          "created_at": "2026-04-23T18:12:13.591491",
+          "updated_at": "2026-04-23T18:12:13.591492",
+          "type": "text"
+        }
+      ],
+      "merged_content": "<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"经度1\">24</Head_Origin:Item>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"纬度1\">23</Head_Origin:Item>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"FPI5\">1</Head_Origin:Item>\n<Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.FPI5\" name=\"分支9\" value=\"1\">\n\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"高程1\">20</Head_Origin:Item>\n</Head_Origin:Field>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"0\" name=\"GPI5\">1</Head_Origin:Item>\n<Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.GPI5\" name=\"分支10\" value=\"1\">\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"方或圆开关\">2</Head_Origin:Item>",
+      "source_block_count": 2
+    },
+    {
+      "chunk_id": "chk_1776939144_4_b4ecf382",
+      "project_id": "proj_path_e2e",
+      "dataset_id": "ds_1776939133_3a18f2d4",
+      "source_block_ids": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "semantic_type": "general_content",
+      "content_snapshot": "<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"GPI6\">1</Head_Origin:Item>\n<Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.GPI6\" name=\"分支11\" value=\"1\">\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"长轴3\">8</Head_Origin:Item>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"FPI6\">1</Head_Origin:Item>\n\n<Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.FPI6\" name=\"分支12\" value=\"1\">\n<He...",
+      "metadata": {
+        "protocol_anchor": "",
+        "field_names": [
+          "CORR",
+          "CYCLE",
+          "DEFAULTVALUE",
+          "FPI6",
+          "FPI7",
+          "GPI6",
+          "HEAD_ORIGIN",
+          "ITEM",
+          "ITEM.FPI6",
+          "ITEM.FPI7",
+          "ITEM.GPI6",
+          "K/K1_6",
+          "K/K1_6/ORIGIN",
+          "MEMBER",
+          "MESSCODE",
+          "NAME",
+          "NAMESPACE",
+          "PRESEQ",
+          "SEQ_1",
+          "STRUCTMESS.",
+          "TIMES",
+          "XMLNS"
+        ],
+        "field_count": 22,
+        "formula_count": 0,
+        "mapping_pair_count": 0,
+        "bit_coverage_count": 0,
+        "range_coverage_count": 0,
+        "token_estimate": 414,
+        "quality_score": 57.6,
+        "evidence_score": 88.8,
+        "noise_penalty": 8.0,
+        "noisy_block_count": 0,
+        "block_count": 4,
+        "merge_method": "rule+llm_boundary",
+        "reason": "字段重叠;页码连续;块类型一致;规则证据密集",
+        "created_method": "semantic_chunk_api"
+      },
+      "created_at": "2026-04-23T18:12:24.894179",
+      "source_blocks": [
+        {
+          "block_id": 11,
+          "project_id": "proj_path_e2e",
+          "file_name": "k1.6.xml",
+          "page_num": 11,
+          "content": "<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"GPI6\">1</Head_Origin:Item>\n                <Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.GPI6\" name=\"分支11\" value=\"1\">\n                    <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"长轴3\">8</Head_Origin:Item>\n                    <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"FPI6\">1</Head_Origin:Item>",
+          "block_type": "text",
+          "cleaned_content": "<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"GPI6\">1</Head_Origin:Item>\n<Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.GPI6\" name=\"分支11\" value=\"1\">\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"长轴3\">8</Head_Origin:Item>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"FPI6\">1</Head_Origin:Item>",
+          "metadata": {
+            "source": "/home/hks/sh/code_generation/K/k1.6.xml",
+            "file_name": "k1.6.xml",
+            "file_type": "xml",
+            "chunk_id": 10,
+            "total_chunks": 14
+          },
+          "created_at": "2026-04-23T18:12:13.591494",
+          "updated_at": "2026-04-23T18:12:13.591494",
+          "type": "text"
+        },
+        {
+          "block_id": 12,
+          "project_id": "proj_path_e2e",
+          "file_name": "k1.6.xml",
+          "page_num": 12,
+          "content": "<Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.FPI6\" name=\"分支12\" value=\"1\">\n                        <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"短轴3\">8</Head_Origin:Item>\n                    </Head_Origin:Field>\n                </Head_Origin:Field>\n                <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"轴向1\">8</Head_Origin:Item>\n            </Head_Origin:Field>\n        </Head_Origin:Field>",
+          "block_type": "text",
+          "cleaned_content": "<Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.FPI6\" name=\"分支12\" value=\"1\">\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"短轴3\">8</Head_Origin:Item>\n</Head_Origin:Field>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"轴向1\">8</Head_Origin:Item>\n</Head_Origin:Field>",
+          "metadata": {
+            "source": "/home/hks/sh/code_generation/K/k1.6.xml",
+            "file_name": "k1.6.xml",
+            "file_type": "xml",
+            "chunk_id": 11,
+            "total_chunks": 14
+          },
+          "created_at": "2026-04-23T18:12:13.591496",
+          "updated_at": "2026-04-23T18:12:13.591497",
+          "type": "text"
+        },
+        {
+          "block_id": 13,
+          "project_id": "proj_path_e2e",
+          "file_name": "k1.6.xml",
+          "page_num": 13,
+          "content": "</Head_Origin:Field>\n        <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"FPI7\">1</Head_Origin:Item>\n        <Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.FPI7\" name=\"分支1\" value=\"1\">\n            <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"飞临时间\">5</Head_Origin:Item>\n        </Head_Origin:Field>\n    </Head_Origin:NameSpace>\n    <MessCode xmlns=\"k/k1_6\">\n        <PreSeq xmlns=\"k/k1_6\" cycle=\"0\" name=\"Seq_1\" times=\"1\">",
+          "block_type": "text",
+          "cleaned_content": "</Head_Origin:Field>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"FPI7\">1</Head_Origin:Item>\n<Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.FPI7\" name=\"分支1\" value=\"1\">\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"飞临时间\">5</Head_Origin:Item>\n</Head_Origin:Field>\n</Head_Origin:NameSpace>\n<MessCode xmlns=\"k/k1_6\">\n<PreSeq xmlns=\"k/k1_6\" cycle=\"0\" name=\"Seq_1\" times=\"1\">",
+          "metadata": {
+            "source": "/home/hks/sh/code_generation/K/k1.6.xml",
+            "file_name": "k1.6.xml",
+            "file_type": "xml",
+            "chunk_id": 12,
+            "total_chunks": 14
+          },
+          "created_at": "2026-04-23T18:12:13.591499",
+          "updated_at": "2026-04-23T18:12:13.591499",
+          "type": "text"
+        },
+        {
+          "block_id": 14,
+          "project_id": "proj_path_e2e",
+          "file_name": "k1.6.xml",
+          "page_num": 14,
+          "content": "<Member xmlns=\"k/k1_6\" corr=\"Head_Origin:StructMess.消息标识\">1</Member>\n        </PreSeq>\n    </MessCode>\n</NameSpace>",
+          "block_type": "text",
+          "cleaned_content": "<Member xmlns=\"k/k1_6\" corr=\"Head_Origin:StructMess.消息标识\">1</Member>\n</PreSeq>\n</MessCode>\n</NameSpace>",
+          "metadata": {
+            "source": "/home/hks/sh/code_generation/K/k1.6.xml",
+            "file_name": "k1.6.xml",
+            "file_type": "xml",
+            "chunk_id": 13,
+            "total_chunks": 14
+          },
+          "created_at": "2026-04-23T18:12:13.591501",
+          "updated_at": "2026-04-23T18:12:13.591502",
+          "type": "text"
+        }
+      ],
+      "merged_content": "<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"GPI6\">1</Head_Origin:Item>\n<Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.GPI6\" name=\"分支11\" value=\"1\">\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"长轴3\">8</Head_Origin:Item>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"FPI6\">1</Head_Origin:Item>\n\n<Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.FPI6\" name=\"分支12\" value=\"1\">\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"短轴3\">8</Head_Origin:Item>\n</Head_Origin:Field>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"轴向1\">8</Head_Origin:Item>\n</Head_Origin:Field>\n\n</Head_Origin:Field>\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"FPI7\">1</Head_Origin:Item>\n<Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.FPI7\" name=\"分支1\" value=\"1\">\n<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"飞临时间\">5</Head_Origin:Item>\n</Head_Origin:Field>\n</Head_Origin:NameSpace>\n<MessCode xmlns=\"k/k1_6\">\n<PreSeq xmlns=\"k/k1_6\" cycle=\"0\" name=\"Seq_1\" times=\"1\">\n\n<Member xmlns=\"k/k1_6\" corr=\"Head_Origin:StructMess.消息标识\">1</Member>\n</PreSeq>\n</MessCode>\n</NameSpace>",
+      "source_block_count": 4
+    }
+  ]
+}

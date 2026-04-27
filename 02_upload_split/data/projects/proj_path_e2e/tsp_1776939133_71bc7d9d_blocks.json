@@ -1,0 +1,245 @@
+{
+  "project_id": "proj_path_e2e",
+  "total_blocks": 14,
+  "created_at": "2026-04-23T18:12:13.545854",
+  "blocks": [
+    {
+      "block_id": 1,
+      "page_num": 1,
+      "content": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<NameSpace xmlns=\"k/k1_6\">\n    <Head_Origin:NameSpace xmlns:Head_Origin=\"k/k1_6/Origin\">\n        <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"威胁类型\">4</Head_Origin:Item>\n        <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"威胁形式\">4</Head_Origin:Item>\n        <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"FPI11\">1</Head_Origin:Item>",
+      "type": "text",
+      "block_type": "text",
+      "cleaned_content": null,
+      "file_name": "k1.6.xml",
+      "project_id": "proj_path_e2e",
+      "metadata": {
+        "source": "/home/hks/sh/code_generation/K/k1.6.xml",
+        "file_name": "k1.6.xml",
+        "file_type": "xml",
+        "chunk_id": 0,
+        "total_chunks": 14
+      }
+    },
+    {
+      "block_id": 2,
+      "page_num": 2,
+      "content": "<Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.FPI11\" name=\"分支1\" value=\"1\">\n            <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"作战单元编号\">32</Head_Origin:Item>\n        </Head_Origin:Field>\n        <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"FPI2\">1</Head_Origin:Item>\n        <Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.FPI2\" name=\"分支2\" value=\"1\">",
+      "type": "text",
+      "block_type": "text",
+      "cleaned_content": null,
+      "file_name": "k1.6.xml",
+      "project_id": "proj_path_e2e",
+      "metadata": {
+        "source": "/home/hks/sh/code_generation/K/k1.6.xml",
+        "file_name": "k1.6.xml",
+        "file_type": "xml",
+        "chunk_id": 1,
+        "total_chunks": 14
+      }
+    },
+    {
+      "block_id": 3,
+      "page_num": 3,
+      "content": "<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"目标编号\">39</Head_Origin:Item>\n        </Head_Origin:Field>\n        <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"FPI3\">1</Head_Origin:Item>\n        <Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.FPI3\" name=\"分支3\" value=\"1\">\n            <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"目标数量\">14</Head_Origin:Item>\n        </Head_Origin:Field>",
+      "type": "text",
+      "block_type": "text",
+      "cleaned_content": null,
+      "file_name": "k1.6.xml",
+      "project_id": "proj_path_e2e",
+      "metadata": {
+        "source": "/home/hks/sh/code_generation/K/k1.6.xml",
+        "file_name": "k1.6.xml",
+        "file_type": "xml",
+        "chunk_id": 2,
+        "total_chunks": 14
+      }
+    },
+    {
+      "block_id": 4,
+      "page_num": 4,
+      "content": "</Head_Origin:Field>\n        <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"GPI1\">1</Head_Origin:Item>\n        <Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.GPI1\" name=\"分支4\" value=\"1\">\n            <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"经度\">24</Head_Origin:Item>\n            <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"纬度\">23</Head_Origin:Item>",
+      "type": "text",
+      "block_type": "text",
+      "cleaned_content": null,
+      "file_name": "k1.6.xml",
+      "project_id": "proj_path_e2e",
+      "metadata": {
+        "source": "/home/hks/sh/code_generation/K/k1.6.xml",
+        "file_name": "k1.6.xml",
+        "file_type": "xml",
+        "chunk_id": 3,
+        "total_chunks": 14
+      }
+    },
+    {
+      "block_id": 5,
+      "page_num": 5,
+      "content": "<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"FPI4\">1</Head_Origin:Item>\n            <Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.FPI4\" name=\"分支5\" value=\"1\">\n                <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"高程\">20</Head_Origin:Item>\n            </Head_Origin:Field>\n        </Head_Origin:Field>",
+      "type": "text",
+      "block_type": "text",
+      "cleaned_content": null,
+      "file_name": "k1.6.xml",
+      "project_id": "proj_path_e2e",
+      "metadata": {
+        "source": "/home/hks/sh/code_generation/K/k1.6.xml",
+        "file_name": "k1.6.xml",
+        "file_type": "xml",
+        "chunk_id": 4,
+        "total_chunks": 14
+      }
+    },
+    {
+      "block_id": 6,
+      "page_num": 6,
+      "content": "</Head_Origin:Field>\n        <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"GPI2\">1</Head_Origin:Item>\n        <Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.GPI2\" name=\"分支6\" value=\"1\">\n            <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"运动速度\">13</Head_Origin:Item>\n            <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"运动方向\">13</Head_Origin:Item>\n        </Head_Origin:Field>",
+      "type": "text",
+      "block_type": "text",
+      "cleaned_content": null,
+      "file_name": "k1.6.xml",
+      "project_id": "proj_path_e2e",
+      "metadata": {
+        "source": "/home/hks/sh/code_generation/K/k1.6.xml",
+        "file_name": "k1.6.xml",
+        "file_type": "xml",
+        "chunk_id": 5,
+        "total_chunks": 14
+      }
+    },
+    {
+      "block_id": 7,
+      "page_num": 7,
+      "content": "</Head_Origin:Field>\n        <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"GPI3\">1</Head_Origin:Item>\n        <Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.GPI3\" name=\"分支7\" value=\"1\">\n            <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"日\">5</Head_Origin:Item>\n            <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"小时\">5</Head_Origin:Item>",
+      "type": "text",
+      "block_type": "text",
+      "cleaned_content": null,
+      "file_name": "k1.6.xml",
+      "project_id": "proj_path_e2e",
+      "metadata": {
+        "source": "/home/hks/sh/code_generation/K/k1.6.xml",
+        "file_name": "k1.6.xml",
+        "file_type": "xml",
+        "chunk_id": 6,
+        "total_chunks": 14
+      }
+    },
+    {
+      "block_id": 8,
+      "page_num": 8,
+      "content": "<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"分钟\">6</Head_Origin:Item>\n            <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"秒\">6</Head_Origin:Item>\n        </Head_Origin:Field>\n        <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"GPI4\">1</Head_Origin:Item>\n        <Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.GPI4\" name=\"分支8\" value=\"1\">",
+      "type": "text",
+      "block_type": "text",
+      "cleaned_content": null,
+      "file_name": "k1.6.xml",
+      "project_id": "proj_path_e2e",
+      "metadata": {
+        "source": "/home/hks/sh/code_generation/K/k1.6.xml",
+        "file_name": "k1.6.xml",
+        "file_type": "xml",
+        "chunk_id": 7,
+        "total_chunks": 14
+      }
+    },
+    {
+      "block_id": 9,
+      "page_num": 9,
+      "content": "<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"经度1\">24</Head_Origin:Item>\n            <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"纬度1\">23</Head_Origin:Item>\n            <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"FPI5\">1</Head_Origin:Item>\n            <Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.FPI5\" name=\"分支9\" value=\"1\">",
+      "type": "text",
+      "block_type": "text",
+      "cleaned_content": null,
+      "file_name": "k1.6.xml",
+      "project_id": "proj_path_e2e",
+      "metadata": {
+        "source": "/home/hks/sh/code_generation/K/k1.6.xml",
+        "file_name": "k1.6.xml",
+        "file_type": "xml",
+        "chunk_id": 8,
+        "total_chunks": 14
+      }
+    },
+    {
+      "block_id": 10,
+      "page_num": 10,
+      "content": "<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"高程1\">20</Head_Origin:Item>\n            </Head_Origin:Field>\n            <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"0\" name=\"GPI5\">1</Head_Origin:Item>\n            <Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.GPI5\" name=\"分支10\" value=\"1\">\n                <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"方或圆开关\">2</Head_Origin:Item>",
+      "type": "text",
+      "block_type": "text",
+      "cleaned_content": null,
+      "file_name": "k1.6.xml",
+      "project_id": "proj_path_e2e",
+      "metadata": {
+        "source": "/home/hks/sh/code_generation/K/k1.6.xml",
+        "file_name": "k1.6.xml",
+        "file_type": "xml",
+        "chunk_id": 9,
+        "total_chunks": 14
+      }
+    },
+    {
+      "block_id": 11,
+      "page_num": 11,
+      "content": "<Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"GPI6\">1</Head_Origin:Item>\n                <Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.GPI6\" name=\"分支11\" value=\"1\">\n                    <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"长轴3\">8</Head_Origin:Item>\n                    <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"FPI6\">1</Head_Origin:Item>",
+      "type": "text",
+      "block_type": "text",
+      "cleaned_content": null,
+      "file_name": "k1.6.xml",
+      "project_id": "proj_path_e2e",
+      "metadata": {
+        "source": "/home/hks/sh/code_generation/K/k1.6.xml",
+        "file_name": "k1.6.xml",
+        "file_type": "xml",
+        "chunk_id": 10,
+        "total_chunks": 14
+      }
+    },
+    {
+      "block_id": 12,
+      "page_num": 12,
+      "content": "<Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.FPI6\" name=\"分支12\" value=\"1\">\n                        <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"短轴3\">8</Head_Origin:Item>\n                    </Head_Origin:Field>\n                </Head_Origin:Field>\n                <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"轴向1\">8</Head_Origin:Item>\n            </Head_Origin:Field>\n        </Head_Origin:Field>",
+      "type": "text",
+      "block_type": "text",
+      "cleaned_content": null,
+      "file_name": "k1.6.xml",
+      "project_id": "proj_path_e2e",
+      "metadata": {
+        "source": "/home/hks/sh/code_generation/K/k1.6.xml",
+        "file_name": "k1.6.xml",
+        "file_type": "xml",
+        "chunk_id": 11,
+        "total_chunks": 14
+      }
+    },
+    {
+      "block_id": 13,
+      "page_num": 13,
+      "content": "</Head_Origin:Field>\n        <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" defaultValue=\"1\" name=\"FPI7\">1</Head_Origin:Item>\n        <Head_Origin:Field xmlns:Head_Origin=\"k/k1_6/Origin\" corr=\"Head_Origin:Item.FPI7\" name=\"分支1\" value=\"1\">\n            <Head_Origin:Item xmlns:Head_Origin=\"k/k1_6/Origin\" name=\"飞临时间\">5</Head_Origin:Item>\n        </Head_Origin:Field>\n    </Head_Origin:NameSpace>\n    <MessCode xmlns=\"k/k1_6\">\n        <PreSeq xmlns=\"k/k1_6\" cycle=\"0\" name=\"Seq_1\" times=\"1\">",
+      "type": "text",
+      "block_type": "text",
+      "cleaned_content": null,
+      "file_name": "k1.6.xml",
+      "project_id": "proj_path_e2e",
+      "metadata": {
+        "source": "/home/hks/sh/code_generation/K/k1.6.xml",
+        "file_name": "k1.6.xml",
+        "file_type": "xml",
+        "chunk_id": 12,
+        "total_chunks": 14
+      }
+    },
+    {
+      "block_id": 14,
+      "page_num": 14,
+      "content": "<Member xmlns=\"k/k1_6\" corr=\"Head_Origin:StructMess.消息标识\">1</Member>\n        </PreSeq>\n    </MessCode>\n</NameSpace>",
+      "type": "text",
+      "block_type": "text",
+      "cleaned_content": null,
+      "file_name": "k1.6.xml",
+      "project_id": "proj_path_e2e",
+      "metadata": {
+        "source": "/home/hks/sh/code_generation/K/k1.6.xml",
+        "file_name": "k1.6.xml",
+        "file_type": "xml",
+        "chunk_id": 13,
+        "total_chunks": 14
+      }
+    }
+  ]
+}

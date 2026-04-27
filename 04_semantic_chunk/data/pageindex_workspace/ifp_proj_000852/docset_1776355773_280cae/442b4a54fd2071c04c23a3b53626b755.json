@@ -1,0 +1,40 @@
+{
+  "id": "442b4a54fd2071c04c23a3b53626b755",
+  "type": "md",
+  "path": "/home/hks/sh/interface_projects/04_semantic_chunk/data/pageindex_docs/ifp_proj_000852/docset_1776355773_280cae/target_cc15ad59aaa332905f5de82fd0a0ed86805482446638f797ffa08328feb8bdd0.md",
+  "doc_name": "target_cc15ad59aaa332905f5de82fd0a0ed86805482446638f797ffa08328feb8bdd0",
+  "doc_description": "J12.0",
+  "line_count": 9,
+  "structure": [
+    {
+      "title": "J12.0",
+      "node_id": "0000",
+      "line_num": 1,
+      "physical_index": 1,
+      "text": "# J12.0\n\n- role: target\n- protocol_type: J12.0\n- message_code: N/A\n\n## Protocol Definition\n\nMISSION_ASSIGNMENT_DISCRETE",
+      "summary": "# J12.0 - role: target - protocol_type: J12.0 - message_code: N/A ## Protocol Definition MISSION_ASSIGNMENT_DISCRETE",
+      "nodes": [
+        {
+          "title": "J12.0",
+          "node_id": "0001",
+          "line_num": 1,
+          "physical_index": 1,
+          "text": "# J12.0\n\n- role: target\n- protocol_type: J12.0\n- message_code: N/A",
+          "summary": "# J12.0 - role: target - protocol_type: J12.0 - message_code: N/A",
+          "nodes": [
+            {
+              "title": "Protocol Definition",
+              "node_id": "0002",
+              "line_num": 7,
+              "physical_index": 7,
+              "text": "## Protocol Definition\n\nMISSION_ASSIGNMENT_DISCRETE",
+              "summary": "## Protocol Definition MISSION_ASSIGNMENT_DISCRETE",
+              "nodes": []
+            }
+          ]
+        }
+      ],
+      "prefix_summary": "# J12.0\n\n- role: target\n- protocol_type: J12.0\n- message_code: N/A\n\n## Protocol Definition\n\nMISSION_ASSIGNMENT_DISCRETE"
+    }
+  ]
+}

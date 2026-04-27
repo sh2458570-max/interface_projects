@@ -1,0 +1,59 @@
+{
+  "project_id": "proj_path_e2e",
+  "dataset_id": "ds_1776939221_15e32790",
+  "doc_set_id": "docset_1776939235_ba2b14",
+  "index_ref": "idx_1776939235",
+  "status": "ready",
+  "protocol_type": null,
+  "message_codes": [],
+  "tags": [],
+  "workspace_dir": "/home/hks/sh/interface_projects/04_semantic_chunk/data/pageindex_workspace/proj_path_e2e/docset_1776939235_ba2b14",
+  "docs_dir": "/home/hks/sh/interface_projects/04_semantic_chunk/data/pageindex_docs/proj_path_e2e/docset_1776939235_ba2b14",
+  "document_count": 1,
+  "documents": [
+    {
+      "doc_id": "e719b64c5738f61899dd02fb36913fb1",
+      "file_name": "k1.6.xml",
+      "normalized_path": "/home/hks/sh/interface_projects/04_semantic_chunk/data/pageindex_docs/proj_path_e2e/docset_1776939235_ba2b14/k1.6.xml_1157fc8fecd4.md",
+      "file_hash": "1157fc8fecd439feb7ac6ba1da57282c477f9c76447bad01852c5d3448636e9b",
+      "protocol_type": null,
+      "message_codes": [],
+      "tags": [],
+      "source_block_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "page_range": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "status": "indexed"
+    }
+  ],
+  "created_at": "2026-04-23T18:13:55",
+  "updated_at": "2026-04-23T18:13:55"
+}

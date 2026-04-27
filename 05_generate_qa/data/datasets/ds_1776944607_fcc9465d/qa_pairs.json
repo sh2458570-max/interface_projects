@@ -1,0 +1,73 @@
+{
+  "dataset_id": "ds_1776944607_fcc9465d",
+  "total_qa": 2,
+  "created_at": "2026-04-23T19:44:18.000039",
+  "qa_pairs": [
+    {
+      "qa_id": "qa_1776944657_0_36a30e",
+      "source_block_ids": [
+        "4",
+        "5",
+        "6",
+        "1",
+        "2",
+        "3",
+        "8",
+        "9",
+        "7"
+      ],
+      "question": "在MIL-STD-6016D协议中，针对Mission Assignment Transmission，若接收方（addressee）不在本方数据库中，系统应如何响应？该响应属于哪个类别（category）？",
+      "answer": "系统应发出类别为4（cat 4）的警报（alert），且不再执行此事务的后续处理。",
+      "qa_task_type": "protocol_understanding",
+      "conversion_mode": null,
+      "conversion_formula": null,
+      "source_field": null,
+      "source_fields": [],
+      "target_field": null,
+      "concept_name": null,
+      "formula_kind": null,
+      "target_protocol_type": null,
+      "target_message_code": null,
+      "instruction": "",
+      "is_low_quality": false,
+      "quality_reason": null,
+      "extracted_info": null,
+      "validation_result": null,
+      "protocol_type": "Link16",
+      "created_at": "2026-04-23T19:44:17.997634"
+    },
+    {
+      "qa_id": "qa_1776944657_1_ed1de0",
+      "source_block_ids": [
+        "4",
+        "5",
+        "6",
+        "1",
+        "2",
+        "3",
+        "8",
+        "9",
+        "7"
+      ],
+      "question": "根据MIL-STD-6016D文档，J12.0 Mission Assignment MAD（Mission Assignment Designation）字段中，\"Refuel\"（加油）和\"Return To Base\"（返航）对应的具体数值（Value）分别是多少？",
+      "answer": "Refuel对应数值1，Return To Base对应数值4。",
+      "qa_task_type": "protocol_understanding",
+      "conversion_mode": null,
+      "conversion_formula": null,
+      "source_field": null,
+      "source_fields": [],
+      "target_field": null,
+      "concept_name": null,
+      "formula_kind": null,
+      "target_protocol_type": null,
+      "target_message_code": null,
+      "instruction": "",
+      "is_low_quality": false,
+      "quality_reason": null,
+      "extracted_info": null,
+      "validation_result": null,
+      "protocol_type": "Link16",
+      "created_at": "2026-04-23T19:44:17.998859"
+    }
+  ]
+}

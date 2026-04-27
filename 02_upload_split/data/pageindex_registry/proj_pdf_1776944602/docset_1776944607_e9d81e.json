@@ -1,0 +1,44 @@
+{
+  "project_id": "proj_pdf_1776944602",
+  "dataset_id": null,
+  "doc_set_id": "docset_1776944607_e9d81e",
+  "index_ref": "idx_1776944607",
+  "status": "ready",
+  "protocol_type": null,
+  "message_codes": [],
+  "tags": [],
+  "workspace_dir": "/home/hks/sh/interface_projects/02_upload_split/data/pageindex_workspace/proj_pdf_1776944602/docset_1776944607_e9d81e",
+  "docs_dir": "/home/hks/sh/interface_projects/02_upload_split/data/pageindex_docs/proj_pdf_1776944602/docset_1776944607_e9d81e",
+  "document_count": 1,
+  "documents": [
+    {
+      "doc_id": "6b0d5a190f0f455e43e1ae02e10ad987",
+      "file_name": "MIL-STD-6016D_J12_excerpt.pdf",
+      "normalized_path": "/home/hks/sh/interface_projects/02_upload_split/data/pageindex_docs/proj_pdf_1776944602/docset_1776944607_e9d81e/mil-std-6016d_j12_excerpt.pdf_1cfa3e0bbc24.md",
+      "file_hash": "1cfa3e0bbc244fee5860c77411bd1c44ee7df77807dcd2aa5034012a51e73e5a",
+      "protocol_type": null,
+      "message_codes": [],
+      "tags": [],
+      "source_block_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "page_range": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "indexed"
+    }
+  ],
+  "created_at": "2026-04-23T19:43:27",
+  "updated_at": "2026-04-23T19:43:27"
+}

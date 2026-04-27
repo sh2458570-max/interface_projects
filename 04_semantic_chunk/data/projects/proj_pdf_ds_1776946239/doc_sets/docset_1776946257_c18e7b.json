@@ -1,0 +1,29 @@
+{
+  "project_id": "proj_pdf_ds_1776946239",
+  "dataset_id": "ds_1776946244_9c02fc37",
+  "doc_set_id": "docset_1776946257_c18e7b",
+  "index_ref": "idx_1776946257",
+  "protocol_type": null,
+  "message_codes": [],
+  "tags": [],
+  "document_count": 1,
+  "documents": [
+    {
+      "doc_id": "b871349e5bbc2be55aef22250da2af4e",
+      "file_name": "MIL-STD-6016D_J12_excerpt.pdf",
+      "file_hash": "163ec4ecc4b01a7d44f8da8e0797d36e0ed23fc3c70ba3c373495347d15beeac",
+      "source_block_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  ],
+  "created_at": "2026-04-23T20:10:57"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "efcb44127643e94d287ec111e88d1df9",
+  "type": "md",
+  "path": "/home/hks/sh/interface_projects/07_protocol_generate_rules/data/pageindex_docs/source_3cedafc16c21bfaf139071bafafa822187bef7bd69f5017d6513d894807d3ec7.md",
+  "doc_name": "source_3cedafc16c21bfaf139071bafafa822187bef7bd69f5017d6513d894807d3ec7",
+  "doc_description": "Temp_Sensor",
+  "line_count": 13,
+  "structure": [
+    {
+      "title": "Temp_Sensor",
+      "node_id": "0000",
+      "line_num": 1,
+      "physical_index": 1,
+      "text": "# Temp_Sensor\n\n- role: source\n- protocol_type: Temp_Sensor\n- message_code: TEMP.SENSOR\n\n## Protocol Definition\n\n<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<NameSpace>\n  <Item name=\"temperature\" defaultValue=\"0\">12</Item>\n  <Item name=\"status\" defaultValue=\"0\">4</Item>",
+      "summary": "# Temp_Sensor - role: source - protocol_type: Temp_Sensor - message_code: TEMP.SENSOR ## Protocol Definition <?xml version=\"1.0\" encoding=\"utf-8\"?> <NameSpace> <Item name=\"temperature\" defaultValue=\"0\">12</Item> <Item name=\"status\" defaultValue=\"0\">4</Item>",
+      "nodes": [
+        {
+          "title": "Temp_Sensor",
+          "node_id": "0001",
+          "line_num": 1,
+          "physical_index": 1,
+          "text": "# Temp_Sensor\n\n- role: source\n- protocol_type: Temp_Sensor\n- message_code: TEMP.SENSOR",
+          "summary": "# Temp_Sensor - role: source - protocol_type: Temp_Sensor - message_code: TEMP.SENSOR",
+          "nodes": [
+            {
+              "title": "Protocol Definition",
+              "node_id": "0002",
+              "line_num": 7,
+              "physical_index": 7,
+              "text": "## Protocol Definition\n\n<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<NameSpace>\n  <Item name=\"temperature\" defaultValue=\"0\">12</Item>\n  <Item name=\"status\" defaultValue=\"0\">4</Item>\n</NameSpace>",
+              "summary": "## Protocol Definition <?xml version=\"1.0\" encoding=\"utf-8\"?> <NameSpace> <Item name=\"temperature\" defaultValue=\"0\">12</Item> <Item name=\"status\" defaultValue=\"0\">4</Item> </NameSpace>",
+              "nodes": []
+            }
+          ]
+        }
+      ],
+      "prefix_summary": "# Temp_Sensor\n\n- role: source\n- protocol_type: Temp_Sensor\n- message_code: TEMP.SENSOR\n\n## Protocol Definition\n\n<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<NameSpace>\n  <Item name=\"temperature\" defaultValue=\"0\">12</Item>\n  <Item name=\"status\" defaultValue=\"0\">4</Item>"
+    }
+  ]
+}

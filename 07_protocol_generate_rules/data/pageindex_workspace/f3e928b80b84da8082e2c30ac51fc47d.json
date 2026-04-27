@@ -1,0 +1,40 @@
+{
+  "id": "f3e928b80b84da8082e2c30ac51fc47d",
+  "type": "md",
+  "path": "/home/hks/sh/interface_projects/07_protocol_generate_rules/data/pageindex_docs/target_c307b6ec84a931be80d4ba3c903b68981b92fd14eff1203fd1afe50e2ae3577b.md",
+  "doc_name": "target_c307b6ec84a931be80d4ba3c903b68981b92fd14eff1203fd1afe50e2ae3577b",
+  "doc_description": "K",
+  "line_count": 23,
+  "structure": [
+    {
+      "title": "K",
+      "node_id": "0000",
+      "line_num": 1,
+      "physical_index": 1,
+      "text": "# K\n\n- role: target\n- protocol_type: K\n- message_code: K\n\n## Protocol Definition\n\n<?xml version='1.0' encoding='utf-8'?>\n<NameSpace xmlns=\"k/head\">\n    <Dimen xmlns=\"k/head\" packHeadLength=\"0\" endian=\"1\" wordLength=\"-1\"/>\n    <Head_Origin:NameSpace xmlns:Head_Origin=\"k/head/Origin\">",
+      "summary": "# K - role: target - protocol_type: K - message_code: K ## Protocol Definition <?xml version='1.0' encoding='utf-8'?> <NameSpace xmlns=\"k/head\"> <Dimen xmlns=\"k/head\" packHeadLength=\"0\" endian=\"1\" wordLength=\"-1\"/> <Head_Origin:NameSpace xmlns:Head_Origin=\"k/head/Origin\">",
+      "nodes": [
+        {
+          "title": "K",
+          "node_id": "0001",
+          "line_num": 1,
+          "physical_index": 1,
+          "text": "# K\n\n- role: target\n- protocol_type: K\n- message_code: K",
+          "summary": "# K - role: target - protocol_type: K - message_code: K",
+          "nodes": [
+            {
+              "title": "Protocol Definition",
+              "node_id": "0002",
+              "line_num": 7,
+              "physical_index": 7,
+              "text": "## Protocol Definition\n\n<?xml version='1.0' encoding='utf-8'?>\n<NameSpace xmlns=\"k/head\">\n    <Dimen xmlns=\"k/head\" packHeadLength=\"0\" endian=\"1\" wordLength=\"-1\"/>\n    <Head_Origin:NameSpace xmlns:Head_Origin=\"k/head/Origin\">\n\t\t<Head_Origin:StructMess xmlns:Head_Origin=\"k/head/Origin\" name=\"FPI1\">1</Head_Origin:StructMess>\n        <Head_Origin:Field xmlns:Head_Origin=\"k/head/Origin\" corr=\"Head_Origin:StructMess.FPI1\" value=\"1\">\n\t\t\t<Head_Origin:StructMess xmlns:Head_Origin=\"k/head/Origin\" name=\"消息标识\">4</Head_Origin:StructMess>\n\t\t\t<Head_Origin:StructMess xmlns:Head_Origin=\"k/head/Origin\" name=\"消息子标识\">7</Head_Origin:StructMess>\n\t\t</Head_Origin:Field>\n    </Head_Origin:NameSpace>\n   \n    <Field xmlns=\"WeaponSynergy/head\" corr=\"Head_Origin:StructMess.消息标识,Head_Origin:StructMess.消息子标识\" value=\"1,6\">K1.6</Field>\n\t<Field xmlns=\"WeaponSynergy/head\" corr=\"Head_Origin:StructMess.消息标识,Head_Origin:StructMess.消息子标识\" value=\"1,7\">K1.7</Field>\n\t<Field xmlns=\"WeaponSynergy/head\" corr=\"Head_Origin:StructMess.消息标识,Head_Origin:StructMess.消息子标识\" value=\"5,1\">K5.1</Field>\n</NameSpace>",
+              "summary": "## Protocol Definition <?xml version='1.0' encoding='utf-8'?> <NameSpace xmlns=\"k/head\"> <Dimen xmlns=\"k/head\" packHeadLength=\"0\" endian=\"1\" wordLength=\"-1\"/> <Head_Origin:NameSpace xmlns:Head_Origin=\"k/head/Origin\"> <Head_Origin:StructMess xmlns:Head_Origin=\"k/head/Origin\" name=\"FPI1\">1</Head_Origin:StructMess> <Head_Origin:Field xmlns:Head_Origin=\"k/head/Origin\" corr=\"Head_Origin:StructMess.FPI1\" value=\"1\"> <Head_Origin:StructMess xmlns:Head_Origin=\"k/head/Origin\" name=\"消息标识\">4</Head_Origin:StructMess> <Head_Origin:StructMess xmlns:Head_Origin=\"k/head/Origin\" name=\"消息子标识\">7</Head_Origin:S...",
+              "nodes": []
+            }
+          ]
+        }
+      ],
+      "prefix_summary": "# K\n\n- role: target\n- protocol_type: K\n- message_code: K\n\n## Protocol Definition\n\n<?xml version='1.0' encoding='utf-8'?>\n<NameSpace xmlns=\"k/head\">\n    <Dimen xmlns=\"k/head\" packHeadLength=\"0\" endian=\"1\" wordLength=\"-1\"/>\n    <Head_Origin:NameSpace xmlns:Head_Origin=\"k/head/Origin\">"
+    }
+  ]
+}
